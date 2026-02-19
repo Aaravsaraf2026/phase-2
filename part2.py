@@ -6,6 +6,7 @@ def hello():
 
 
 name ="guddu"    
+name3 ="guddu"    
 name2 ="guddu"    
 def by():
     if name == "guddu":
