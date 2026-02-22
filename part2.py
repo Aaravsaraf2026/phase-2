@@ -2,6 +2,7 @@ print("say hello")
 print("say hi")
 
 def hello():
+    print("same change")
     print("hello")
 
 
